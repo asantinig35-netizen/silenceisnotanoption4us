@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Silence Is Not An Option 4 Us</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #111;
+      color: #fff;
+    }
+
+    header {
+      background: #000;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav a {
+      color: #ff3b3b;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 50px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h1, h2 {
+      color: #ff3b3b;
+    }
+
+    .merch-item {
+      background: #222;
+      padding: 20px;
+      margin: 15px 0;
+      border-radius: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #000;
+      margin-top: 40px;
+    }
+
+    button {
+      background: #ff3b3b;
+      border: none;
+      padding: 10px 15px;
+      color: white;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Silence Is Not An Option 4 Us</h1>
+  <nav>
+    <a href="#about">About Us</a>
+    <a href="#merch">Merchandise</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="home">
+  <h2>Our Voice Matters</h2>
+  <p>
+    Silence allows injustice to continue. We stand together to speak out, raise awareness,
+    and create change in our communities.
+  </p>
+</section>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>
+    Silence Is Not An Option 4 Us is an advocacy organization dedicated to empowering
+    individuals to speak up against injustice, inequality, and oppression.
+  </p>
+
+  <p>
+    Our mission is to amplify unheard voices, educate communities, and promote action
+    through awareness campaigns, events, and community engagement.
+  </p>
+
+  <p>
+    We believe that change begins when people refuse to stay silent.
+  </p>
+</section>
+
+<section id="merch">
+  <h2>Merchandise</h2>
+
+  <div class="merch-item">
+    <h3>Statement T-Shirt</h3>
+    <p>“Silence Is Not An Option” printed tee.</p>
+    <button>Buy Now</button>
+  </div>
+
+  <div class="merch-item">
+    <h3>Hoodie</h3>
+    <p>Stay warm while standing for a cause.</p>
+    <button>Buy Now</button>
+  </div>
+
+  <div class="merch-item">
+    <h3>Sticker Pack</h3>
+    <p>Spread the message everywhere you go.</p>
+    <button>Buy Now</button>
+  </div>
+
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p>Email: support@silenceisnotanoption4us.org</p>
+  <p>Instagram: @silenceisnotanoption4us</p>
+
+  <form>
+    <p>
+      <input type="text" placeholder="Your Name" required>
+    </p>
+    <p>
+      <input type="email" placeholder="Your Email" required>
+    </p>
+    <p>
+      <textarea placeholder="Your Message" rows="5"></textarea>
+    </p>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Silence Is Not An Option 4 Us</p>
+</footer>
+
+</body>
+</html>
